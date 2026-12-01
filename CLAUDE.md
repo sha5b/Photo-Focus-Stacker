@@ -27,4 +27,4 @@ The global skills look up their commands here. A `none` row uses the skill's fal
 | worker cap | none |
 | outputs | `results/` (unverified) |
 | references index | none |
-| decision record | memory decisions-log.md |
+| decision record | `docs/decisions/` |
